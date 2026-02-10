@@ -1,0 +1,30 @@
+# War Thunder Benchmark Configuration
+# This file defines which benchmarks to run
+
+# Output file for results
+results_file: "benchmark_results.csv" # Results saved after each benchmark
+
+# List of benchmarks to run
+benchmarks:
+  - name: "High Settings - Tank"
+    config: "high" # Config file from configs/high.txt
+    type: "tank" # Benchmark type: tank, air, or naval or battle for the bridge
+
+  - name: "Low Settings - Tank"
+    config: "low"
+    type: "tank"
+
+  # Add more as needed:
+  - name: "High Settings - Battle for the Bridge"
+    config: "high"
+    type: "battle_for_the_bridge"
+
+  # - name: "Ultra Settings - Tank"
+  #   config: "ultra"
+  #   type: "tank"
+
+# Optional settings
+settings:
+  delay_between_runs: 10 # Seconds to wait between benchmarks
+  backup_original_config: true
+  close_game_after_suite: false

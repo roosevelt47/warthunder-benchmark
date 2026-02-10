@@ -1,0 +1,86 @@
+graphicsQuality:t="low"
+
+video{
+  antialiasing_mode:t="off"
+  antialiasing_upscaling:t="native"
+  fonts:t="compact"
+  antialiasing_fgc:i=0
+  enableHdr:b=no
+  resolution:t="2560 x 1440"
+  antialiasing_sharpening:i=0
+  compatibilityMode:b=no
+  vsync:b=no
+  driver:t="auto"
+  mode:t="windowed"
+  windowed:b=yes
+  perfMetrics:i=1
+  vrStreamerMode:b=no
+  vreye:t="left"
+  latency:i=1
+}
+
+debug{
+  netLogerr:b=yes
+  screenshotAsJpeg:b=yes
+  screenshotHiRes:b=no
+}
+
+graphics{
+  rendinstDistMul:r=0.5
+  landquality:i=0
+  shadowQuality:t="low"
+  backgroundScale:r=0.85
+  bvhRiGenRange:i=3000
+  mirrorQuality:i=0
+  waterQuality:t="low"
+  RTRRes:t="half"
+  tireTracksQuality:i=0
+  bloomQuality:i=1
+  motionBlurStrength:i=0
+  lenseFlares:b=no
+  texquality:t="medium"
+  enableRTSM:t="off"
+  grassRadiusMul:r=0.1
+  motionBlurCancelCamera:b=no
+  physicsQuality:i=1
+  RTAOQuality:t="off"
+  RTRWaterRes:t="half"
+  ssaa:r=1
+  displacementQuality:i=1
+  RTRTranslucent:t="off"
+  giQuality:t="low"
+  fxQuality:t="low"
+  waterEffectsQuality:t="low"
+  PTGIQuality:t="off"
+  contactShadowsQuality:i=0
+  panoramaResolution:i=1024
+  advancedShore:b=no
+  enableBVH:b=no
+  bvhMode:t="off"
+  fxDistortionStrength:r=0
+  RTRQuality:t="off"
+  RTSMQuality:t="low"
+  riGpuObjects:b=no
+  anisotropy:i=1
+  lastClipSize:i=4096
+  skyQuality:i=2
+  RTRWater:b=no
+  cloudsQuality:i=2
+  volfogQuality:t="off"
+}
+
+gameplay{
+  enableVR:b=no
+}
+
+render{
+  shadows:b=yes
+  ssrQuality:i=0
+  selfReflection:b=no
+  ssaoQuality:i=0
+}
+
+sound{
+  fmod_sound_enable:b=no
+  speakerMode:t="auto"
+}

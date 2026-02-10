@@ -1,0 +1,4 @@
+timestamp,benchmark_name,config,average_fps,minimal_fps,rating,screenshot
+20260209_220703,High Settings - Tank,high,136.9,,8590.0,screenshots/benchmark_high_20260209_220703.png
+20260209_220922,Low Settings - Tank,low,151.5,,9512.0,screenshots/benchmark_low_20260209_220922.png
+20260209_221023,High Settings - Air,high,125.4,,743.0,screenshots/benchmark_high_20260209_221023.png
